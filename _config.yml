@@ -123,14 +123,10 @@ footer:
     - label: "X"
       icon: "fab fa-fw fa-x"
       url: "https://x.com/thejonbeckett"
-    - label: "Disclaimer"
-      icon: "fas fa-fw fa-info-circle"
-      url: "/disclaimer/"
 
 # Reading Files
 include:
   - .htaccess
-  - _pages
 keep_files:
   - .git
   - .svn
